@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="354.94" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-12-29T06:51:24.409972500Z">
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate searching gift card and removing gift card from cart" time="36.661">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When Search Gift card in searchbox..........................................passed
+And click Add to Cart.......................................................passed
+And Click on Remove.........................................................passed
+Then Item should be removed.................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Question and Answer section and search a query" time="37.993">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When navigate to all occasion gift card page................................passed
+And click on product........................................................passed
+And click on question and answer section....................................passed
+And enter data and click on search..........................................passed
+Then see the results........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with valid set of data - #1.1" time="50.496">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto to all occasion gift card page....................................passed
+And click on card...........................................................passed
+And goto question and answer section........................................passed
+And click on Ask a question.................................................passed
+And enter valid data from 2 and 1...........................................passed
+And Click on Preview button and submit button...............................passed
+Then It should navigate to Thank you page...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with valid set of data - #1.2" time="45.844">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto to all occasion gift card page....................................passed
+And click on card...........................................................passed
+And goto question and answer section........................................passed
+And click on Ask a question.................................................passed
+And enter valid data from 2 and 2...........................................passed
+And Click on Preview button and submit button...............................passed
+Then It should navigate to Thank you page...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with valid set of data - #1.3" time="47.562">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto to all occasion gift card page....................................passed
+And click on card...........................................................passed
+And goto question and answer section........................................passed
+And click on Ask a question.................................................passed
+And enter valid data from 2 and 3...........................................passed
+And Click on Preview button and submit button...............................passed
+Then It should navigate to Thank you page...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with invalid set of data - #1.1" time="41.35">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto all occasion gift card page.......................................passed
+And click on item card......................................................passed
+And goto question and answer................................................passed
+And click on Ask a question button..........................................passed
+And enter invalid set of data from 3 and 1..................................passed
+And Click on Preview button.................................................passed
+Then It should throw erro...................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with invalid set of data - #1.2" time="42.031">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto all occasion gift card page.......................................passed
+And click on item card......................................................passed
+And goto question and answer................................................passed
+And click on Ask a question button..........................................passed
+And enter invalid set of data from 3 and 2..................................passed
+And Click on Preview button.................................................passed
+Then It should throw erro...................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate Ask your question form with invalid set of data - #1.3" time="52.728">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When goto all occasion gift card page.......................................passed
+And click on item card......................................................passed
+And goto question and answer................................................passed
+And click on Ask a question button..........................................passed
+And enter invalid set of data from 3 and 3..................................passed
+And Click on Preview button.................................................passed
+Then It should throw erro...................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="26.558" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-12-29T06:38:46.973233500Z">
+<testcase classname="To test the Gift card module of Best Buy website" name="To validate e-gift card form with invalid set of data - #1.1" time="26.313">
+<system-out><![CDATA[
+Given User is on Gift Card page of Best Buy website.........................passed
+When Go to Shop e-gift cards................................................passed
+And Enter invalid data from 1 and 1.........................................passed
+And click on Add to Cart....................................................passed
+Then Error message display..................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
